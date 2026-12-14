@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MediExpert educational medical symptom analysis expert system.">
+    <title>MediExpert | Medical Expert System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="brand">
+        <span class="brand-icon">✚</span>
+        Medi<span>Expert</span>
+    </a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#checker">Symptom Checker</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">INTELLIGENT HEALTHCARE PROJECT</span>
+            <h1>Understand Your Symptoms.<br><span>Explore Your Health.</span></h1>
+            <p>
+                An educational medical expert system that uses
+                predefined knowledge and logical rules to analyse
+                selected symptoms and provide general health guidance.
+            </p>
+            <a href="#checker" class="primary-btn">Start Symptom Analysis →</a>
+            <div class="hero-note">Educational project · Rule-based analysis</div>
+        </div>
+        <div class="hero-art">
+            <div class="medical-circle">
+                <div class="cross">✚</div>
+                <div class="pulse">♡</div>
+            </div>
+            <div class="floating-card">
+                <span>✦</span>
+                Intelligent Rule-Based System
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div><strong>12</strong><span>Body categories</span></div>
+        <div><strong>100+</strong><span>Planned symptom options</span></div>
+        <div><strong>20</strong><span>Educational condition profiles</span></div>
+        <div><strong>100%</strong><span>Browser based</span></div>
+    </section>
+
+    <section class="section" id="checker">
+        <div class="section-heading">
+            <span class="eyebrow">HEALTH ASSESSMENT</span>
+            <h2>Symptom Checker</h2>
+            <p>Select the body area and choose all applicable symptoms.</p>
+        </div>
+
+        <div class="checker-card">
+            <div class="step-label">STEP 01 — BASIC INFORMATION</div>
+            <div class="form-grid">
+                <div class="field">
+                    <label for="age">Age group</label>
+                    <select id="age">
+                        <option value="">Select age group</option>
+                        <option>Under 18</option>
+                        <option>18–30</option>
+                        <option>31–45</option>
+                        <option>46–60</option>
+                        <option>Above 60</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="duration">Duration of symptoms</label>
+                    <select id="duration">
+                        <option value="">Select duration</option>
+                        <option value="1">Less than 24 hours</option>
+                        <option value="2">1–3 days</option>
+                        <option value="3">4–7 days</option>
+                        <option value="4">More than a week</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="severity">Overall severity</label>
+                    <select id="severity">
+                        <option value="">Select severity</option>
+                        <option>Mild</option>
+                        <option>Moderate</option>
+                        <option>Severe</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="step-label">STEP 02 — SELECT BODY CATEGORY</div>
+            <div id="categoryList" class="category-grid"></div>
+
+            <div class="symptom-area">
+                <div class="symptom-title">
+                    <div>
+                        <h3 id="categoryTitle">Select a category</h3>
+                        <p>Choose all symptoms that apply.</p>
+                    </div>
+                    <span id="selectedCount" class="count">0 selected</span>
+                </div>
+                <div id="symptomList" class="symptom-grid">
+                    <p class="empty-message">Choose a body category above to see symptoms.</p>
+                </div>
+            </div>
+
+            <div class="step-label">STEP 03 — ADDITIONAL INFORMATION</div>
+            <div class="field">
+                <label for="progress">How are your symptoms changing?</label>
+                <select id="progress">
+                    <option value="">Select an option</option>
+                    <option>Getting better</option>
+                    <option>Staying the same</option>
+                    <option>Getting worse</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="notes">Additional information (optional)</label>
+                <textarea id="notes" rows="3"
+                    placeholder="Describe any other relevant information..."></textarea>
+            </div>
+
+            <button id="analyseBtn" class="primary-btn full-btn">
+                Analyse Selected Symptoms →
+            </button>
+            <button id="resetBtn" class="secondary-btn full-btn">
+                Reset Assessment
+            </button>
+            <div id="formMessage" class="message" role="alert"></div>
+        </div>
+    </section>
+
+    <section class="section results-section" id="results" hidden>
+        <div class="section-heading">
+            <span class="eyebrow">ASSESSMENT SUMMARY</span>
+            <h2>Analysis Results</h2>
+            <p>Educational rule-matching results based on your selections.</p>
+        </div>
+        <div id="resultContent" class="checker-card" aria-live="polite"></div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="section-heading">
+            <span class="eyebrow">ABOUT THE PROJECT</span>
+            <h2>How MediExpert Works</h2>
+            <p>A rule-based expert system developed using fundamental
+               computer science concepts.</p>
+        </div>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon">📋</div>
+                <h3>Knowledge Base</h3>
+                <p>Stores predefined symptom and condition information.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">⚙️</div>
+                <h3>Inference Engine</h3>
+                <p>Applies IF-THEN rules to the selected symptoms.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Result Analysis</h3>
+                <p>Displays matching rules and general health information.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="#home" class="brand">✚ MediExpert</a>
+    <p>Class 11 ISC Computer Science Project</p>
+    <p class="disclaimer">
+        DISCLAIMER: This is an educational demonstration, not a medical
+        diagnostic tool. It cannot confirm diseases or prescribe treatment.
+        Consult a qualified healthcare professional for medical advice.
+        For emergencies, contact local emergency services.
+    </p>
+    <p>© 2026 MediExpert Educational Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
