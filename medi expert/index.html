@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediExpert - Medical Expert System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="brand">✚ Medi<span>Expert</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#checker">Symptom Checker</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">INTELLIGENT HEALTHCARE PROJECT</span>
+        <h1>Understand Your Symptoms.<br>
+            <span>Explore Your Health.</span>
+        </h1>
+        <p>
+            An educational medical expert system that analyses
+            selected symptoms and provides general care guidance,
+            treatment information and warning signs.
+        </p>
+        <a href="#checker" class="primary-btn">
+            Start Symptom Analysis →
+        </a>
+    </div>
+
+    <div class="hero-art">
+        <div class="medical-circle">✚</div>
+        <div class="floating-card">Intelligent Medical Expert System</div>
+    </div>
+</section>
+
+<section class="stats">
+    <div><strong>8</strong><span>Medical Categories</span></div>
+    <div><strong>100+</strong><span>Symptom Options</span></div>
+    <div><strong>3</strong><span>Progress Options</span></div>
+    <div><strong>24/7</strong><span>Browser Access</span></div>
+</section>
+
+<section class="section" id="checker">
+
+    <div class="section-heading">
+        <span class="eyebrow">HEALTH ASSESSMENT</span>
+        <h2>Symptom Checker</h2>
+        <p>Select your information and symptoms to view the educational care guide.</p>
+    </div>
+
+    <div class="checker-card">
+
+        <div class="step-label">STEP 01 — BASIC INFORMATION</div>
+
+        <div class="form-grid">
+
+            <div class="field">
+                <label for="age">Age Group</label>
+                <select id="age">
+                    <option value="">Select age group</option>
+                    <option>Under 18</option>
+                    <option>18–30</option>
+                    <option>31–45</option>
+                    <option>46–60</option>
+                    <option>Above 60</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="duration">Duration of Symptoms</label>
+                <select id="duration">
+                    <option value="">Select duration</option>
+                    <option>Less than 24 hours</option>
+                    <option>1–3 days</option>
+                    <option>4–7 days</option>
+                    <option>More than a week</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="severity">Overall Severity</label>
+                <select id="severity">
+                    <option value="">Select severity</option>
+                    <option>Mild</option>
+                    <option>Moderate</option>
+                    <option>Severe</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="symptomTrend">Symptom Progress</label>
+                <select id="symptomTrend">
+                    <option value="">Select progress</option>
+                    <option value="worse">Getting Worse</option>
+                    <option value="same">Staying the Same</option>
+                    <option value="better">Getting Better</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="step-label">STEP 02 — SELECT MEDICAL CATEGORY</div>
+
+        <div id="categoryList" class="category-grid"></div>
+
+        <div class="symptom-area">
+
+            <div class="symptom-title">
+                <div>
+                    <h3 id="categoryTitle">Select a Category</h3>
+                    <p>Choose all symptoms that apply.</p>
+                </div>
+                <span id="selectedCount" class="count">0 selected</span>
+            </div>
+
+            <div id="symptomList" class="symptom-grid">
+                <p class="empty-message">
+                    Select a category to view its symptoms.
+                </p>
+            </div>
+
+        </div>
+
+        <button id="analyseBtn" class="primary-btn full-btn">
+            Analyse Symptoms →
+        </button>
+
+        <button id="resetBtn" class="secondary-btn full-btn">
+            Reset Assessment
+        </button>
+
+        <div id="formMessage" class="message" role="alert"></div>
+
+    </div>
+</section>
+
+<section class="section results-section" id="results" hidden>
+
+    <div class="section-heading">
+        <span class="eyebrow">MEDICAL MANAGEMENT GUIDE</span>
+        <h2>Analysis & Treatment Results</h2>
+        <p>General educational guidance based on the selected symptoms.</p>
+    </div>
+
+    <div id="resultContent" class="checker-card" aria-live="polite"></div>
+
+</section>
+
+</main>
+
+<footer>
+    <a href="#home" class="brand">✚ MediExpert</a>
+    <p>Class 11 ISC Computer Science Project</p>
+
+    <p class="disclaimer">
+        DISCLAIMER: MediExpert is an educational symptom information
+        project, not a medical diagnostic system. It cannot confirm
+        diseases, prescribe medicines or replace a doctor.
+        Consult a qualified healthcare professional for diagnosis
+        and treatment. Seek emergency care for serious warning signs.
+    </p>
+
+    <p>© 2026 MediExpert Educational Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
